@@ -1,0 +1,75 @@
+
+/* Body */
+body {
+    background-color: tan;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Challenge 7: Make the font for all elements Arial */
+* {
+    font-family: Arial;
+}
+
+/* Banner */
+.banner {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.banner h1 {
+    font-size: 100px;
+    margin: 0;
+}
+
+/* Navigation */
+nav {
+    background-color: darkred;
+    padding: 5px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0;
+    display: inline-block;
+    width: 24%;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* Challenge 8: Remove the underline for all hyperlinks */
+a {
+    text-decoration: none;
+}
+
+/* Challenge 9: Add a bottom border when hovering */
+nav a:hover {
+    border-bottom: 2px solid white;
+}
+
+/* Main */
+.main {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    flex: 1;
+}
+
+.main h2 {
+    color: darkred;
+    font-size: 24pt;
+}
+
+/* Footer */
+#footer {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
