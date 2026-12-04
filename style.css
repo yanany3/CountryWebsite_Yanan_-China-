@@ -69,6 +69,11 @@ nav a:hover {
 }
 
 
+.main p{
+  font-size: 17pt;
+  font-family: "comic Sans Ms";
+}
+
 #footer {
     background-color: rgb(139, 0, 0);
     color: white;
